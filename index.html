@@ -1,494 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio</title>
-    <link rel="icon" href="./image/Logo.png" type="image/png">
-    <!-- Bootstrap CSS via CDN -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Ícones Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <!-- Prism.js CSS (tema escuro opcional) -->
-    <link href="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
-
-    <!-- EmailJS (lib externa) -->
-    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
-
-    <link rel="stylesheet" href="./style/reset.css">
-    <link rel="stylesheet" href="./style/root.css">
-    <link rel="stylesheet" href="./style/fonts.css">
-    <link rel="stylesheet" href="./style/main.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfólio de Felipe Meneguzzi, analista de dados e desenvolvedor back-end em Erechim, RS.">
+    <meta name="theme-color" content="#191a19">
+    <title>Felipe Meneguzzi — Dados e desenvolvimento back-end</title>
+    <link rel="icon" href="image/Logo.png">
+    <link rel="stylesheet" href="style/main.css">
 </head>
-
 <body>
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
-        <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
-            <div class="container">
-                <a class="navbar-brand d-flex align-items-center" href="#Home" aria-label="Ir para o início">
-                    <img src="./image/LogoBalck.png" alt="Logo" width="60" height="42" class="me-2">
-                    <span>Felipe Meneguzzi</span>
-                </a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-
-                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
-                    <ul class="navbar-nav gap-3">
-                        <li class="nav-item">
-                            <a class="nav-link" aria-current="page" href="#Home">Inicio</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#about">Sobre</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#projects">Projetos</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contact">Contato</a>
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
+        <nav class="wrap" aria-label="Principal">
+            <a class="brand" href="#Home" aria-label="Felipe Meneguzzi, início"><img src="image/LogoBalck.png" alt=""></a>
+            <div class="menu"><a href="#projects">Projetos</a><a href="#about">Sobre</a><a href="#contact">Contato</a></div>
         </nav>
     </header>
-    <main>
-        <section id="Home" class="intro-section py-5 bg-dark text-white">
-            <div class="container">
-                <div class="row align-items-center">
-
-                    <div class="col-md-6 text-center mb-4 mb-md-0">
-                        <img src="./image/Perfil.jpeg" alt="Fotoo" class="rounded-circle mb-3" width="190" height="200">
-                        <p>⚙️ Sou um profissional experiente em Desenvolvimento Back-End com foco em Java e seus
-                            frameworks, como Spring Boot e Java Swing.
-                            Atuo atualmente como Analista de Dados na área bancaria.
-                            Tenho conhecimento em redes e administração de servidores Windows. ⚙️</p>
-
-                        <div class="links d-flex justify-content-center gap-3 mb-3">
-                            <a href="https://github.com/Felipe-Meneguzz1" target="_blank" class="icon-link">
-                                <i class="bi bi-github fs-4 text-white"></i></a>
-                            <a href="https://www.linkedin.com/in/felipe-meneguzzi-81a02522a/" target="_blank"
-                                class="icon-link">
-                                <i class="bi bi-linkedin fs-4 text-white"></i></a>
-                            <a href="https://www.instagram.com/fe_meneguzzi/?igsh=ZWlrZXRjMjdtdjQ1#" target="_blank"
-                                class="icon-link">
-                                <i class="bi bi-instagram fs-4 text-white"></i></a>
-                            <a href="#contact" class="icon-link">
-                                <i class="bi bi-envelope fs-4 text-white"></i></a>
-                            <a href="./docs/Curriculum Felipe Meneguzzi.pdf" download class="btn btn-outline-warning">
-                                Baixar Currículo
-                            </a>
-                        </div>
-
-                    </div>
-
-                    <div class="col-md-6">
-                        <div class="code-card p-4 rounded"
-                            style="background: #0d1117; color: #c9d1d9; font-family: monospace;">
-                            <div class="mb-3 d-flex gap-2">
-                                <span class="dot bg-danger rounded-circle"></span>
-                                <span class="dot bg-warning rounded-circle"></span>
-                                <span class="dot bg-success rounded-circle"></span>
-                            </div>
-                            <pre><code class="language-javascript">
-const coder = {
-    name: 'Felipe Meneguzzi',
-    company: 'Coop Cred. Uniprime Sul',
-    location: 'Brasil',
-    skills: ['Java', 'Spring Boot', 'SQLServer', 
-             'API Rest', 'Microservices', 
-             'Docker', 'AWS'],
-    hireable: true,
-    contact: 'lipemeneguzzi@gmail.com'
-};
-</code></pre>
-
-                        </div>
-                    </div>
+    <main id="conteudo" class="wrap">
+        <section id="Home" class="hero" aria-labelledby="nome">
+            <div>
+                <p class="role">Analista de dados / Desenvolvedor back-end</p>
+                <h1 id="nome">Felipe<br>Meneguzzi<span>.</span></h1>
+                <p class="intro">Trabalho com dados financeiros na Uniprime Sul. Desenvolvo APIs em Java e uso SQL Server para transformar os dados da cooperativa em relatórios.</p>
+                <div class="actions">
+                    <a class="button" href="#projects">Ver projetos <span aria-hidden="true">↓</span></a>
+                    <a class="text-link" href="docs/Curriculum%20Felipe%20Meneguzzi.pdf" download>Baixar currículo</a>
                 </div>
             </div>
+            <figure>
+                <img class="portrait" src="image/Perfil.jpeg" width="1200" height="1600" alt="Felipe Meneguzzi ao ar livre">
+                <figcaption>Erechim, RS</figcaption>
+            </figure>
         </section>
-
-        <section id="about" class="sobre-conhecimentos-container">
-
-            <section class="sobre">
-                <h2 class="titulo-secao">Sobre Mim</h2>
-
-                <div class="accordion accordion-flush custom-accordion" id="accordionFlushExample">
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#flush-formacao" aria-expanded="false" aria-controls="flush-formacao">
-                                <i class="fas fa-graduation-cap me-2 text-warning"></i> Formação
-                            </button>
-                        </h2>
-                        <div id="flush-formacao" class="accordion-collapse collapse"
-                            data-bs-parent="#accordionFlushExample">
-                            <div class="accordion-body">
-                                Minha trajetória acadêmica na área da tecnologia começou em 2023, logo após a conclusão
-                                do ensino médio.
-                                Iniciei o curso de Ciências da Computação na Universidade Regional Integrada (URI), em
-                                Erechim/RS.
-                                A conclusão está prevista para 2026.
-                                Após a graduação, pretendo me especializar em FinTech, com foco no setor financeiro.
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#flush-habilidades" aria-expanded="false"
-                                aria-controls="flush-habilidades">
-                                <i class="fas fa-code me-2 text-info"></i> Habilidades
-                            </button>
-                        </h2>
-                        <div id="flush-habilidades" class="accordion-collapse collapse"
-                            data-bs-parent="#accordionFlushExample">
-                            <div class="accordion-body">
-                                Tenho sólido conhecimento em desenvolvimento back-end, com forte ênfase em Java e seus
-                                diversos frameworks,
-                                especialmente o Spring Boot.
-                                Tenho experiência no desenvolvimento de APIs RESTful e microserviços utilizando esse
-                                framework.
-                                Atualmente, atuo na área de Análise de Dados, utilizando SQL Server para manipulação e
-                                análise de dados.
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#flush-experiencia" aria-expanded="false"
-                                aria-controls="flush-experiencia">
-                                <i class="fas fa-briefcase me-2 text-success"></i> Experiências
-                            </button>
-                        </h2>
-                        <div id="flush-experiencia" class="accordion-collapse collapse"
-                            data-bs-parent="#accordionFlushExample">
-                            <div class="accordion-body">
-                                Atualmente, atuo como Analista de Dados na Coop Cred Uniprime Sul desde 2024.
-                                Sou responsável por analisar e interpretar dados financeiros, além de desenvolver
-                                relatórios e dashboards
-                                para apoiar a tomada de decisões estratégicas.<br><br>
-                                Também participei de uma Bolsa de Estudos na Compass UOL,
-                                onde pude aprimorar minhas habilidades em programação e desenvolvimento de software.
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="accordion-item">
-                        <h2 class="accordion-header">
-                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
-                                data-bs-target="#flush-metas" aria-expanded="false" aria-controls="flush-metas">
-                                <i class="fas fa-bullseye me-2 text-danger"></i> Metas
-                            </button>
-                        </h2>
-                        <div id="flush-metas" class="accordion-collapse collapse"
-                            data-bs-parent="#accordionFlushExample">
-                            <div class="accordion-body">
-                                Minhas principais metas envolvem aprofundar meus conhecimentos em tecnologias voltadas
-                                ao setor financeiro,
-                                como análise preditiva e machine learning aplicado a dados bancários. Busco atuar em
-                                empresas inovadoras do segmento FinTech,
-                                contribuindo com soluções eficientes e seguras. A médio prazo, pretendo realizar uma
-                                especialização na área de Engenharia de Dados ou Ciência de Dados.
-                                E aprender uma Nova linguagem, como Ruby ou Python.
-                            </div>
-                        </div>
-                    </div>
+        <section id="projects" class="section" aria-labelledby="projetos-titulo">
+            <h2 id="projetos-titulo">Projetos</h2>
+            <article class="feature">
+                <div>
+                    <p class="meta">Trabalho de conclusão de curso · URI Erechim</p>
+                    <h3>Selyran</h3>
+                    <p>Desenvolvi um aplicativo para acompanhar receitas, despesas e investimentos. Ele calcula a evolução mensal da carteira e usa IA para explicar os indicadores a partir dos dados do usuário.</p>
                 </div>
-            </section>
-
-            <div class="conhecimentos">
-                <h2>Tecnologias</h2>
-                <div class="grid-cards">
-                    <div class="knowledge-card">
-                        <iconify-icon icon="devicon:java" width="64" height="64"></iconify-icon>
-                    </div>
-
-                    <div class="knowledge-card">
-                        <iconify-icon icon="devicon:spring-wordmark" width="64" height="64"></iconify-icon>
-                    </div>
-
-                    <div class="knowledge-card">
-                        <iconify-icon icon="devicon:thymeleaf-wordmark" width="64" height="64"></iconify-icon>
-                    </div>
-
-                    <div class="knowledge-card">
-                        <iconify-icon icon="devicon:microsoftsqlserver-wordmark" width="64" height="64"></iconify-icon>
-                    </div>
-                    <div class="knowledge-card">
-                        <iconify-icon icon="devicon:mysql-wordmark" width="64" height="64"></iconify-icon>
-                    </div>
-
-                    <div class="knowledge-card">
-                        <iconify-icon icon="logos:aws" width="64" height="64"></iconify-icon>
-                    </div>
-
-                    <div class="knowledge-card">
-                        <iconify-icon icon="devicon:insomnia-wordmark" width="64" height="64"></iconify-icon>
-                    </div>
-
-                    <div class="knowledge-card">
-                        <iconify-icon icon="devicon:github-wordmark" width="64" height="64"></iconify-icon>
-                    </div>
-
-                    <div class="knowledge-card">
-                        <iconify-icon icon="devicon:docker-wordmark" width="64" height="64"></iconify-icon>
-                    </div>
-
-                    <div class="knowledge-card">
-                        <iconify-icon icon="carbon:microservices-1" width="64" height="64"></iconify-icon>
-                    </div>
-
-                    <div class="knowledge-card">
-                        <iconify-icon icon="devicon:csharp" width="64" height="64"></iconify-icon>
-                    </div>
-
-                    <div class="knowledge-card">
-                        <iconify-icon icon="devicon:intellij" width="64" height="64"></iconify-icon>
-                    </div>
-
-                </div>
-            </div>
-
-        </section>
-
-        <section id="projects" class="intro-section py-5 bg-dark text-white">
-            <h2 class="text-center mb-2 ">Projetos</h2>
-            <p class="text-center">Passe para o lado e descubra alguns projetos que realizei.</p>
-            <div class="container">
-
-                <div id="carouselProjetos" class="carousel slide" data-bs-ride="carousel">
-                    <div class="carousel-inner">
-
-                        <div class="carousel-item active">
-                            <div class="d-flex justify-content-center gap-4 mb-5">
-                                <!-- Projeto 1 -->
-                                <div class="card bg-dark text-white shadow-lg border-0" style="width: 25rem;">
-                                    <img src="./image/MoneyMap1.jpeg" class="card-img-top p-4 rounded" alt="...">
-                                    <div class="card-body">
-                                        <h5 class="card-title">MoneyMap Investimentos</h5>
-                                        <p class="card-text">Um dos meus ultilimos projetos realizados. Tratasse de uma
-                                            Site web de Gerenciamento de Ações, Fiis e etc. Nele é possivel organizar
-                                            seus ativos, gerenciar lucro e perdas e demais funcionalidades baseadas no investidor.</p>
-                                        <div class="d-flex justify-content-center">
-                                            <a href="#" class="btn btn-outline-light px-4">Projeto em Andamento</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="carousel-item">
-                            <div class="d-flex justify-content-center gap-4 mb-5">
-                                <!-- Projeto 2 -->
-                                <div class="card bg-dark text-white shadow-lg border-0" style="width: 25rem;">
-                                    <img src="./image/AutoStock Car.png" class="card-img-top p-4 rounded" alt="...">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Auto Stock Car</h5>
-                                        <p class="card-text">Sistema de gerenciamento de estoque com funcionalidade de vendas, 
-                                            desenvolvido em Java, com GUI pura. Permite cadastro, atualização, remoção e controle
-                                             de produtos em tempo real.
-                                        </p>
-                                        <div class="d-flex justify-content-center">
-                                            <a href="https://github.com/Felipe-Meneguzz1/AutoStockCar"
-                                                target="_blank" class="btn btn-outline-light px-4">Saiba Mais</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="carousel-item">
-                            <div class="d-flex justify-content-center gap-4 mb-5">
-                                <!-- Projeto 3-->
-                                <div class="card bg-dark text-white shadow-lg border-0" style="width: 25rem;">
-                                    <img src="./image/download.jpg" class="card-img-top p-4 rounded"
-                                        alt="Imagem Intra Sul">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Intra Sul</h5>
-                                        <p class="card-text">Intranet desenvolvida para a empresa em qual trabalho.
-                                            Essa intranet busca auxilixar os colaboradores a localizarem links, ver
-                                            dashboards,
-                                            e politicas internas da empresa.
-                                        </p>
-                                        <div class="d-flex justify-content-center">
-                                            <a href="#" class="btn btn-outline-light px-4">Projeto Privado</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="carousel-item">
-                            <div class="d-flex justify-content-center gap-4 mb-5">
-                                <!-- Projeto 4 -->
-                                <div class="card bg-dark text-white shadow-lg border-0" style="width: 25rem;">
-                                    <img src="./image/Csharp.png" class="card-img-top p-4 rounded" alt="...">
-                                    <div class="card-body">
-                                        <h5 class="card-title">Processamento de Imagem</h5>
-                                        <p class="card-text">Projeto da Faculdade usando C#, totalmente desenvolvido
-                                            para
-                                            tratar os difernetes
-                                            problemas e estilos de imagem, desenvolvido sem nenhuma ultilização de
-                                            bibliotecas externas.
-                                        </p>
-                                        <div class="d-flex justify-content-center">
-                                            <a href="https://github.com/Felipe-Meneguzz1/ProcessamentoDeImagem"
-                                               target="_blank" class="btn btn-outline-light px-4">Saiba Mais</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="carousel-item">
-                            <div class="d-flex justify-content-center gap-4 mb-5">
-                                <!-- Projeto 5 -->
-                                <div class="card bg-dark text-white shadow-lg border-0" style="width: 25rem;">
-                                    <img src="./image/download.png" class="card-img-top p-4 rounded" alt="...">
-                                    <div class="card-body">
-                                        <h5 class="card-title">API Rest - Estacionamento</h5>
-                                        <p class="card-text">API Desenvolvida para fazer o gerencionamento de um parque
-                                            de
-                                            estacionamento.
-                                            Desenvolvida puramente em Spring, e ultizando MongoDB.
-                                        </p>
-                                        <div class="d-flex justify-content-center">
-                                            <a href="https://github.com/Felipe-Meneguzz1/Park-API"
-                                                target="_blank" class="btn btn-outline-light px-4">Saiba Mais</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="carousel-item">
-                            <div class="d-flex justify-content-center gap-4 mb-5">
-                                <!-- Projeto 5 -->
-                                <div class="card bg-dark text-white shadow-lg border-0" style="width: 25rem;">
-                                    <img src="./image/download.png" class="card-img-top p-4 rounded" alt="...">
-                                    <div class="card-body">
-                                        <h5 class="card-title">API Rest - WorkShop</h5>
-                                        <p class="card-text">Este projeto foi desenvolvido como parte de um programa de
-                                            bolsa
-                                            e tem como objetivo demonstrar os fundamentos de uma aplicação estilo "rede
-                                            social", utiliza Java com Spring Boot e banco de dados MongoDB, focando em boas
-                                            práticas desenvolvimento e organização de código.
-                                        </p>
-                                        <div class="d-flex justify-content-center">
-                                            <a href="https://github.com/Felipe-Meneguzz1/WorkShop-Spring-MongoDB"
-                                               target="_blank" class="btn btn-outline-light px-4">Saiba Mais</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Controles -->
-                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselProjetos"
-                        data-bs-slide="prev">
-                        <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
-                        <span class="visually-hidden">Anterior</span>
-                    </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#carouselProjetos"
-                        data-bs-slide="next">
-                        <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
-                        <span class="visually-hidden">Próximo</span>
-                    </button>
-                </div>
-
+                <dl class="stack">
+                    <div><dt>Aplicativo</dt><dd>Flutter</dd></div>
+                    <div><dt>Back-end</dt><dd>Java / Spring Boot</dd></div>
+                    <div><dt>Banco de dados</dt><dd>PostgreSQL</dd></div>
+                    <div><dt>Análise com IA</dt><dd>Python / FastAPI</dd></div>
+                </dl>
+            </article>
+            <div class="project-list">
+                <article><h3>MoneyMap Investimentos</h3><p>Aplicação web para organizar ações e fundos imobiliários e acompanhar ganhos e perdas da carteira.</p><span class="meta">Em andamento</span></article>
+                <article><h3>Auto Stock Car</h3><p>Sistema em Java para cadastrar produtos, registrar vendas e acompanhar o estoque.</p><a href="https://github.com/Felipe-Meneguzz1/AutoStockCar" aria-label="Ver código de Auto Stock Car">Ver código ↗</a></article>
+                <article><h3>Intra Sul</h3><p>Intranet que reúne os painéis, links e políticas que os colegas da cooperativa usam no dia a dia.</p><span class="meta">Projeto privado</span></article>
+                <article><h3>Processamento de imagem</h3><p>Projeto da faculdade em que implementei operações de tratamento de imagens em C# sem bibliotecas externas.</p><a href="https://github.com/Felipe-Meneguzz1/ProcessamentoDeImagem" aria-label="Ver código de Processamento de imagem">Ver código ↗</a></article>
+                <article><h3>API de estacionamento</h3><p>API REST para gerenciar um estacionamento, construída com Spring e MongoDB.</p><a href="https://github.com/Felipe-Meneguzz1/Park-API" aria-label="Ver código da API de estacionamento">Ver código ↗</a></article>
+                <article><h3>Workshop Spring</h3><p>Aplicação de rede social que desenvolvi durante a bolsa de estudos usando Spring Boot e MongoDB.</p><a href="https://github.com/Felipe-Meneguzz1/WorkShop-Spring-MongoDB" aria-label="Ver código de Workshop Spring">Ver código ↗</a></article>
             </div>
         </section>
-
-        <section id="contact" class="contact-section py-5 text-white">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <h2 class="fw-bold">Vamos conversar?</h2>
-                    <p class="lead">Se você tem alguma dúvida, sugestão ou gostaria de me contatar para algum projeto,
-                        fique à vontade
-                        para me mandar uma mensagem.</p>
-                </div>
-
-                <div class="row align-items-center justify-content-center">
-                    <!-- Coluna com imagem ilustrativa -->
-                    <div class="col-md-6 mb-4 mb-md-0 text-center">
-                        <img src="./image/self-control.png" alt="Contato" class="img-fluid" style="max-width: 250px;">
-                    </div>
-
-                    <!-- Coluna com o formulário -->
-                    <div class="col-md-6">
-                        <div class="card bg-dark text-light shadow-lg border-0 p-4">
-                            <form id="contact-form" action="https://formsubmit.co/lipemeneguzzi@gmail.com"
-                                method="POST">
-                                <div class="mb-3">
-                                    <label for="title" class="form-label">Assunto</label>
-                                    <input type="text" class="form-control" id="title" name="title"
-                                        placeholder="Assunto" required>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="name" class="form-label">Nome</label>
-                                    <input type="text" class="form-control" id="name" name="from_name"
-                                        placeholder="Seu nome" required>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="email" class="form-label">E-mail</label>
-                                    <input type="email" class="form-control" id="email" name="reply_to"
-                                        placeholder="Seu e-mail" required>
-                                </div>
-                                <div class="mb-3">
-                                    <label for="message" class="form-label">Mensagem</label>
-                                    <textarea class="form-control" id="message" name="message"
-                                        placeholder="Sua mensagem" rows="4" required></textarea>
-                                </div>
-
-                                <!-- Evita captcha -->
-                                <input type="hidden" name="_captcha" value="false">
-
-                                <!-- Redireciona após o envio -->
-                                <input type="hidden" name="_next" value="https://portifolioprogramador.netlify.app/#contact">
-
-                                <div class="d-flex justify-content-center">
-                                    <button type="submit" class="btn btn-primary">Enviar</button>
-                                </div>
-                            </form>
-                        </div>
-                    </div>
-                </div>
+        <section id="about" class="section split" aria-labelledby="sobre-titulo">
+            <h2 id="sobre-titulo">Sobre mim</h2>
+            <div class="details">
+                <h3>Experiência</h3><p>Desde 2024, sou analista de dados na Uniprime Sul. Crio relatórios e dashboards para as equipes acompanharem os resultados financeiros. Também participei de um programa de bolsas em desenvolvimento de software na Compass UOL.</p>
+                <h3>Formação</h3><p>Curso Ciência da Computação na URI Erechim desde 2023, com conclusão prevista para 2026. Quero aprofundar meus estudos em engenharia de dados aplicada ao setor financeiro.</p>
+                <h3>Tecnologias</h3><p>Trabalho com Java, Spring Boot, APIs REST e SQL Server. Também tenho experiência com MySQL, Docker, AWS, redes e servidores Windows.</p>
             </div>
         </section>
-
+        <section id="contact" class="section split" aria-labelledby="contato-titulo">
+            <div><h2 id="contato-titulo">Contato</h2>
+                <a class="text-link email" href="mailto:lipemeneguzzi@gmail.com">lipemeneguzzi@gmail.com</a>
+                <div class="social"><a href="https://github.com/Felipe-Meneguzz1">GitHub</a><a href="https://www.linkedin.com/in/felipe-meneguzzi-81a02522a/">LinkedIn</a><a href="https://www.instagram.com/fe_meneguzzi/">Instagram</a></div>
+            </div>
+            <form action="https://formsubmit.co/lipemeneguzzi@gmail.com" method="post">
+                <div class="inputs">
+                    <label>Nome<input name="from_name" autocomplete="name" required></label>
+                    <label>E-mail<input name="reply_to" type="email" autocomplete="email" required></label>
+                </div>
+                <label>Assunto<input name="title" required></label>
+                <label>Mensagem<textarea name="message" rows="4" required></textarea></label>
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_next" value="https://portifolioprogramador.netlify.app/#contact">
+                <button class="button" type="submit">Enviar mensagem</button>
+            </form>
+        </section>
     </main>
-
-
-
-    <footer class="bg-dark text-white py-4">
-        <div class="container text-center">
-            <p class="mb-0">&copy; 2025 Felipe Meneguzzi. Todos os direitos reservados.</p>
-        </div>
-    </footer>
-    <!-- Bootstrap JS -->
-    <link rel="stylesheet" href="./script.js">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-
-    <!-- Seu script personalizado -->
-    <script src="script.js"></script>
-    <!-- Prism.js JS -->
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/prism.min.js"></script>
-    <!-- Suporte a linguagem JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/prismjs@1.29.0/components/prism-javascript.min.js"></script>
-
+    <footer class="wrap"><span>Felipe Meneguzzi</span><a href="#Home">Voltar ao início ↑</a></footer>
 </body>
-
 </html>
